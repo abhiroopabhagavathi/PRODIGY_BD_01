@@ -1,4 +1,4 @@
-# User Management Backend - PRODIGY_BD_01
+# User Management Backend 
 
 A RESTful API for user management built with Spring Boot and Java.
 
